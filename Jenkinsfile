@@ -9,7 +9,7 @@ pipeline {
         }
         stage('Deploy') {
             steps {
-                sh 'deploy-demo.sh'
+                sh '/home/shreyas/Desktop/deploy-demo.sh'
             }
         }
     }
