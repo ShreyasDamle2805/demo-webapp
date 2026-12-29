@@ -9,7 +9,7 @@ pipeline {
         }
         stage('Deploy') {
             steps {
-                sh '/home/shreyas/Desktop/deploy-demo.sh'
+                sh '/home/shreyas/Desktop/deploy-demo.sh target/demo-webapp.war'
             }
         }
     }
